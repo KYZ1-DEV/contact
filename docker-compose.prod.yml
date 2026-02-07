@@ -1,0 +1,21 @@
+version: "3.9"
+
+services:
+  app:
+    image: myapp:latest
+    restart: always
+    ports:
+      - "80:80"
+    env_file:
+      - .env.production
+
+  db:
+    image: mysql:8
+    environment:
+      MYSQL_ROOT_PASSWORD: ${DB_PASSWORD}
+      MYSQL_DATABASE: ${DB_DATABASE}
+    volumes:
+      - db_data:/var/lib/mysql
+
+volumes:
+  db_data:

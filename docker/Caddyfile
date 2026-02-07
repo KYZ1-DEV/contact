@@ -1,0 +1,8 @@
+:80
+
+root * /app/src/public
+encode gzip
+
+php_fastcgi unix//tmp/frankenphp.sock
+
+file_server

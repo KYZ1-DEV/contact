@@ -1,0 +1,10 @@
+vendor
+node_modules
+.git
+.gitignore
+.env
+.env.production
+Dockerfile
+docker-compose*
+npm-debug.log
+README.md
